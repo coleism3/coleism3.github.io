@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cole</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; min-height: 100%; }
+  body {
+    font-family: system-ui, -apple-system, sans-serif;
+    color: #0b2545;
+    min-height: 100vh;
+    display: flex; align-items: center; justify-content: center;
+    padding: 24px;
+    background: repeating-linear-gradient(45deg,
+      #1e6fd9 0 40px, #8ecbff 40px 80px);
+    background-size: 113.137px 113.137px; /* 80px stripe period / sin(45deg) */
+    animation: slide 3s linear infinite;
+  }
+  @keyframes slide { to { background-position: 113.137px 0; } }
+  @media (prefers-reduced-motion: reduce) { body { animation: none; } }
+  .card {
+    background: rgba(255,255,255,0.92);
+    border-radius: 16px;
+    padding: 32px 28px;
+    max-width: 440px; width: 100%;
+    box-shadow: 0 10px 40px rgba(11,37,69,0.3);
+  }
+  h1 { margin: 0 0 4px; font-size: 28px; }
+  .sub { margin: 0 0 24px; color: #4a6283; }
+  h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .08em; color: #4a6283; margin: 20px 0 8px; }
+  a.link {
+    display: block; text-decoration: none; color: inherit;
+    padding: 14px 16px; margin-bottom: 10px;
+    border-radius: 10px; background: #eaf4ff; border: 1px solid #cfe5ff;
+    transition: transform .1s, background .1s;
+  }
+  a.link:hover { background: #d8ecff; transform: translateY(-1px); }
+  a.link b { display: block; }
+  a.link span { font-size: 14px; color: #4a6283; }
+</style>
+</head>
+<body>
+  <main class="card">
+    <h1>Cole</h1>
+    <p class="sub">A place for my stuff.</p>
+
+    <h2>Tools</h2>
+    <a class="link" href="/dark/">
+      <b>Dark launcher</b>
+      <span>A simple dark app launcher page. Handy on Android.</span>
+    </a>
+
+    <h2>Elsewhere</h2>
+    <a class="link" href="https://github.com/coleism3">
+      <b>GitHub</b>
+      <span>github.com/coleism3</span>
+    </a>
+  </main>
+</body>
+</html>
